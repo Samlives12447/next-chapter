@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T14:12+00:00",
+"updated": "2026-11-28T22:48+00:00",
 "jobs": [
 {
 "title": "Teacher of Science",
@@ -62,21 +62,6 @@
 "website": "https://public.dorothy-stringer.co.uk/ds/Pages/Home.aspx"
 },
 {
-"title": "SENCO & Targeted Provision Lead",
-"school": "St Mary's School",
-"town": "Heathfield",
-"lat": 50.9409,
-"lon": 0.2488,
-"miles": 16.6,
-"pay": "",
-"posted": "2026-11-24",
-"closes": "2026-12-11T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/senco-targeted-provision-lead",
-"kind": "teach",
-"primary": false,
-"website": "http://www.sabden.org.uk"
-},
-{
 "title": "Level 3 Nursery Practitioner",
 "school": "Southgate Primary",
 "town": "Crawley",
@@ -105,6 +90,21 @@
 "kind": "teach",
 "primary": false,
 "website": "http://www.phcs.org.uk/"
+},
+{
+"title": "Teacher of KS3 / KS4 Computing",
+"school": "The Forest School",
+"town": "Horsham",
+"lat": 51.0588,
+"lon": -0.3081,
+"miles": 16.1,
+"pay": "",
+"posted": "2026-11-20",
+"closes": "2026-12-07T09:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-ks3-ks4-computing",
+"kind": "teach",
+"primary": false,
+"website": "http://www.theforestschool.com/"
 },
 {
 "title": "Headteacher",
@@ -242,21 +242,6 @@
 "website": "https://www.holytrinitycrawley.org.uk/"
 },
 {
-"title": "Teacher of English",
-"school": "Hailsham Academy",
-"town": "Hailsham",
-"lat": 50.8663,
-"lon": 0.2559,
-"miles": 16.0,
-"pay": "£32,916 – £51,047",
-"posted": "2026-10-08",
-"closes": "2026-12-01T08:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-english-cf13bfd8-3a9a-4863-84da-37b3e850c79b",
-"kind": "teach",
-"primary": true,
-"website": "http://www.hailsham-academy.org"
-},
-{
 "title": "Second in Maths",
 "school": "Brighton Aldridge Community Academy",
 "town": "Brighton",
@@ -270,6 +255,21 @@
 "kind": "teach",
 "primary": false,
 "website": "https://www.baca-uk.org.uk"
+},
+{
+"title": "Teacher of English",
+"school": "Hailsham Academy",
+"town": "Hailsham",
+"lat": 50.8663,
+"lon": 0.2559,
+"miles": 16.0,
+"pay": "£32,916 – £51,047",
+"posted": "2026-10-08",
+"closes": "2026-12-01T08:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-english-cf13bfd8-3a9a-4863-84da-37b3e850c79b",
+"kind": "teach",
+"primary": true,
+"website": "http://www.hailsham-academy.org"
 },
 {
 "title": "Headteacher",
