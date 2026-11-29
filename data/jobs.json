@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T14:16+00:00",
+"updated": "2026-11-29T23:08+00:00",
 "jobs": [
 {
 "title": "Teacher of Science",
@@ -92,6 +92,21 @@
 "website": "https://www.holytrinitycrawley.org.uk/"
 },
 {
+"title": "SEND Class Teacher",
+"school": "Moulsecoomb Primary School",
+"town": "Brighton",
+"lat": 50.8495,
+"lon": -0.1107,
+"miles": 0.9,
+"pay": "National Teachers Main & Upper Payscales plus SEND Allowance",
+"posted": "2026-11-16",
+"closes": "2026-12-06T23:59",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/send-class-teacher-moulsecoomb-primary-school",
+"kind": "teach",
+"primary": true,
+"website": "https://www.moulsecoomb.brighton-hove.sch.uk/"
+},
+{
 "title": "Headteacher",
 "school": "St. Mark's CofE Primary School",
 "town": "Haywards Heath",
@@ -122,21 +137,6 @@
 "website": "http://www.forgewoodschool.org"
 },
 {
-"title": "SEND Teacher",
-"school": "Ifield Community College",
-"town": "Crawley",
-"lat": 51.1177,
-"lon": -0.2099,
-"miles": 18.2,
-"pay": "£35,602 – £54,328",
-"posted": "2026-11-10",
-"closes": "2026-12-04T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/send-teacher-ifield-community-college",
-"kind": "teach",
-"primary": false,
-"website": "https://ifieldcc.org.uk"
-},
-{
 "title": "Teacher of Design Technology",
 "school": "Ifield Community College",
 "town": "Crawley",
@@ -147,6 +147,21 @@
 "posted": "2026-11-10",
 "closes": "2026-12-04T12:00",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-design-technology-ifield-community-college-crawley-west-sussex",
+"kind": "teach",
+"primary": false,
+"website": "https://ifieldcc.org.uk"
+},
+{
+"title": "SEND Teacher",
+"school": "Ifield Community College",
+"town": "Crawley",
+"lat": 51.1177,
+"lon": -0.2099,
+"miles": 18.2,
+"pay": "£35,602 – £54,328",
+"posted": "2026-11-10",
+"closes": "2026-12-04T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/send-teacher-ifield-community-college",
 "kind": "teach",
 "primary": false,
 "website": "https://ifieldcc.org.uk"
