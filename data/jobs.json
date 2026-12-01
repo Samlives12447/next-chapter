@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T16:56+00:00",
+"updated": "2026-12-01T07:44+00:00",
 "jobs": [
 {
 "title": "Teacher",
@@ -17,21 +17,6 @@
 "website": "http://www.oakwoodprimaryacademy.org"
 },
 {
-"title": "Teacher of Science",
-"school": "Bohunt School Worthing",
-"town": "Worthing",
-"lat": 50.8233,
-"lon": -0.3734,
-"miles": 11.8,
-"pay": "£34,069 – £46,940",
-"posted": "2026-11-27",
-"closes": "2026-12-11T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-6b0adea7-692d-4121-b2e3-f7daf797e8d6",
-"kind": "teach",
-"primary": false,
-"website": "http://www.bohuntworthing.com"
-},
-{
 "title": "Alternative Curriculum Teacher (Offsite Provision)",
 "school": "Dorothy Stringer School",
 "town": "Brighton",
@@ -47,6 +32,21 @@
 "website": "https://public.dorothy-stringer.co.uk/ds/Pages/Home.aspx"
 },
 {
+"title": "Level 3 Nursery Practitioner",
+"school": "Southgate Primary",
+"town": "Crawley",
+"lat": 51.1058,
+"lon": -0.1904,
+"miles": 17.2,
+"pay": "£22,425.08",
+"posted": "2026-11-24",
+"closes": "2026-12-13T23:59",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/level-3-nursery-practitioner-southgate-primary",
+"kind": "teach",
+"primary": true,
+"website": "http://www.southgateprimary.co.uk"
+},
+{
 "title": "Teacher of Science",
 "school": "Peacehaven Community School",
 "town": "Peacehaven",
@@ -60,6 +60,21 @@
 "kind": "teach",
 "primary": false,
 "website": "http://www.phcs.org.uk/"
+},
+{
+"title": "SENCO & Targeted Provision Lead",
+"school": "St Mary's School",
+"town": "Heathfield",
+"lat": 50.9409,
+"lon": 0.2488,
+"miles": 16.6,
+"pay": "",
+"posted": "2026-11-24",
+"closes": "2026-12-11T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/senco-targeted-provision-lead",
+"kind": "teach",
+"primary": false,
+"website": "http://www.sabden.org.uk"
 },
 {
 "title": "Teacher of KS3 / KS4 Computing",
@@ -122,21 +137,6 @@
 "website": "http://www.st-marks.w-sussex.sch.uk"
 },
 {
-"title": "SEND Teacher",
-"school": "Ifield Community College",
-"town": "Crawley",
-"lat": 51.1177,
-"lon": -0.2099,
-"miles": 18.2,
-"pay": "£35,602 – £54,328",
-"posted": "2026-11-10",
-"closes": "2026-12-04T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/send-teacher-ifield-community-college",
-"kind": "teach",
-"primary": false,
-"website": "https://ifieldcc.org.uk"
-},
-{
 "title": "Teacher of Design Technology",
 "school": "Ifield Community College",
 "town": "Crawley",
@@ -147,6 +147,21 @@
 "posted": "2026-11-10",
 "closes": "2026-12-04T12:00",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-design-technology-ifield-community-college-crawley-west-sussex",
+"kind": "teach",
+"primary": false,
+"website": "https://ifieldcc.org.uk"
+},
+{
+"title": "SEND Teacher",
+"school": "Ifield Community College",
+"town": "Crawley",
+"lat": 51.1177,
+"lon": -0.2099,
+"miles": 18.2,
+"pay": "£35,602 – £54,328",
+"posted": "2026-11-10",
+"closes": "2026-12-04T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/send-teacher-ifield-community-college",
 "kind": "teach",
 "primary": false,
 "website": "https://ifieldcc.org.uk"
