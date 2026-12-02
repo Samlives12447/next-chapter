@@ -1,6 +1,21 @@
 {
-"updated": "2026-12-01T07:44+00:00",
+"updated": "2026-12-02T06:55+00:00",
 "jobs": [
+{
+"title": "Teacher of Science",
+"school": "Bohunt School Worthing",
+"town": "Worthing",
+"lat": 50.8233,
+"lon": -0.3734,
+"miles": 11.8,
+"pay": "£34,069 – £46,940",
+"posted": "2026-11-27",
+"closes": "2026-12-11T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-6b0adea7-692d-4121-b2e3-f7daf797e8d6",
+"kind": "teach",
+"primary": false,
+"website": "http://www.bohuntworthing.com"
+},
 {
 "title": "Teacher",
 "school": "Oakwood Primary Academy",
@@ -15,6 +30,21 @@
 "kind": "teach",
 "primary": true,
 "website": "http://www.oakwoodprimaryacademy.org"
+},
+{
+"title": "Teacher of Media and Film Studies",
+"school": "Uckfield College",
+"town": "Uckfield",
+"lat": 50.9754,
+"lon": 0.1036,
+"miles": 12.2,
+"pay": "£34,069 to £52,835",
+"posted": "2026-11-26",
+"closes": "2026-12-07T09:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-media-and-film-studies-uckfield-college",
+"kind": "teach",
+"primary": false,
+"website": "http://www.uckfield.college"
 },
 {
 "title": "Alternative Curriculum Teacher (Offsite Provision)",
@@ -47,21 +77,6 @@
 "website": "http://www.southgateprimary.co.uk"
 },
 {
-"title": "Teacher of Science",
-"school": "Peacehaven Community School",
-"town": "Peacehaven",
-"lat": 50.7961,
-"lon": 0.0031,
-"miles": 6.7,
-"pay": "£34,069 – £52,835",
-"posted": "2026-11-24",
-"closes": "2026-12-08T15:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-6f96b661-5a27-495a-bb27-ca86bbaffe38",
-"kind": "teach",
-"primary": false,
-"website": "http://www.phcs.org.uk/"
-},
-{
 "title": "SENCO & Targeted Provision Lead",
 "school": "St Mary's School",
 "town": "Heathfield",
@@ -75,6 +90,21 @@
 "kind": "teach",
 "primary": false,
 "website": "http://www.sabden.org.uk"
+},
+{
+"title": "Teacher of Science",
+"school": "Peacehaven Community School",
+"town": "Peacehaven",
+"lat": 50.7961,
+"lon": 0.0031,
+"miles": 6.7,
+"pay": "£34,069 – £52,835",
+"posted": "2026-11-24",
+"closes": "2026-12-08T15:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-6f96b661-5a27-495a-bb27-ca86bbaffe38",
+"kind": "teach",
+"primary": false,
+"website": "http://www.phcs.org.uk/"
 },
 {
 "title": "Teacher of KS3 / KS4 Computing",
@@ -137,21 +167,6 @@
 "website": "http://www.st-marks.w-sussex.sch.uk"
 },
 {
-"title": "Teacher of Design Technology",
-"school": "Ifield Community College",
-"town": "Crawley",
-"lat": 51.1177,
-"lon": -0.2099,
-"miles": 18.2,
-"pay": "£35,602 – £54,328",
-"posted": "2026-11-10",
-"closes": "2026-12-04T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-design-technology-ifield-community-college-crawley-west-sussex",
-"kind": "teach",
-"primary": false,
-"website": "https://ifieldcc.org.uk"
-},
-{
 "title": "SEND Teacher",
 "school": "Ifield Community College",
 "town": "Crawley",
@@ -165,21 +180,6 @@
 "kind": "teach",
 "primary": false,
 "website": "https://ifieldcc.org.uk"
-},
-{
-"title": "Teacher of Science",
-"school": "The Littlehampton Academy",
-"town": "Littlehampton",
-"lat": 50.8148,
-"lon": -0.5353,
-"miles": 18.8,
-"pay": "£34,069 – £52,835 Salary is dependant of experince M1-UP3",
-"posted": "2026-11-09",
-"closes": "2026-12-01T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-ca830b38-b974-4812-b09e-8381d859fb35",
-"kind": "teach",
-"primary": false,
-"website": "http://www.tla.woodard.co.uk/"
 },
 {
 "title": "Year 5 Teacher",
@@ -210,21 +210,6 @@
 "kind": "teach",
 "primary": false,
 "website": "https://www.holytrinitycrawley.org.uk/"
-},
-{
-"title": "Teacher of English",
-"school": "Hailsham Academy",
-"town": "Hailsham",
-"lat": 50.8663,
-"lon": 0.2559,
-"miles": 16.0,
-"pay": "£32,916 – £51,047",
-"posted": "2026-10-08",
-"closes": "2026-12-01T08:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-english-cf13bfd8-3a9a-4863-84da-37b3e850c79b",
-"kind": "teach",
-"primary": true,
-"website": "http://www.hailsham-academy.org"
 },
 {
 "title": "Headteacher",
