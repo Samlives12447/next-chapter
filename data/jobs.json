@@ -1,6 +1,21 @@
 {
-"updated": "2026-12-02T06:55+00:00",
+"updated": "2026-12-03T11:37+00:00",
 "jobs": [
+{
+"title": "Teacher",
+"school": "Summerdown School",
+"town": "Eastbourne",
+"lat": 50.7918,
+"lon": 0.2754,
+"miles": 17.5,
+"pay": "£34,069 – £46,940",
+"posted": "2026-12-02",
+"closes": "2027-01-04T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-summerdown-school",
+"kind": "teach",
+"primary": true,
+"website": "http://www.thesouthfieldtrust.com"
+},
 {
 "title": "Teacher of Science",
 "school": "Bohunt School Worthing",
@@ -15,21 +30,6 @@
 "kind": "teach",
 "primary": false,
 "website": "http://www.bohuntworthing.com"
-},
-{
-"title": "Teacher",
-"school": "Oakwood Primary Academy",
-"town": "Eastbourne",
-"lat": 50.8048,
-"lon": 0.2687,
-"miles": 17.0,
-"pay": "M1 £34,069 – M6 £46,940",
-"posted": "2026-11-27",
-"closes": "2026-12-07T09:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-oakwood-primary-academy",
-"kind": "teach",
-"primary": true,
-"website": "http://www.oakwoodprimaryacademy.org"
 },
 {
 "title": "Teacher of Media and Film Studies",
@@ -62,21 +62,6 @@
 "website": "https://public.dorothy-stringer.co.uk/ds/Pages/Home.aspx"
 },
 {
-"title": "Level 3 Nursery Practitioner",
-"school": "Southgate Primary",
-"town": "Crawley",
-"lat": 51.1058,
-"lon": -0.1904,
-"miles": 17.2,
-"pay": "£22,425.08",
-"posted": "2026-11-24",
-"closes": "2026-12-13T23:59",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/level-3-nursery-practitioner-southgate-primary",
-"kind": "teach",
-"primary": true,
-"website": "http://www.southgateprimary.co.uk"
-},
-{
 "title": "SENCO & Targeted Provision Lead",
 "school": "St Mary's School",
 "town": "Heathfield",
@@ -90,6 +75,21 @@
 "kind": "teach",
 "primary": false,
 "website": "http://www.sabden.org.uk"
+},
+{
+"title": "Level 3 Nursery Practitioner",
+"school": "Southgate Primary",
+"town": "Crawley",
+"lat": 51.1058,
+"lon": -0.1904,
+"miles": 17.2,
+"pay": "£22,425.08",
+"posted": "2026-11-24",
+"closes": "2026-12-13T23:59",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/level-3-nursery-practitioner-southgate-primary",
+"kind": "teach",
+"primary": true,
+"website": "http://www.southgateprimary.co.uk"
 },
 {
 "title": "Teacher of Science",
@@ -182,19 +182,19 @@
 "website": "https://ifieldcc.org.uk"
 },
 {
-"title": "Year 5 Teacher",
-"school": "City Academy Whitehawk",
-"town": "Brighton",
-"lat": 50.8254,
-"lon": -0.1074,
-"miles": 2.5,
-"pay": "M1 £34,069 to M6 £46,940",
-"posted": "2026-11-06",
-"closes": "2026-12-03T09:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/year-5-teacher-city-academy-whitehawk",
+"title": "Teacher of Design Technology",
+"school": "Ifield Community College",
+"town": "Crawley",
+"lat": 51.1177,
+"lon": -0.2099,
+"miles": 18.2,
+"pay": "£35,602 – £54,328",
+"posted": "2026-11-10",
+"closes": "2026-12-04T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-design-technology-ifield-community-college-crawley-west-sussex",
 "kind": "teach",
-"primary": true,
-"website": "http://www.caw.brighton-hove.sch.uk"
+"primary": false,
+"website": "https://ifieldcc.org.uk"
 },
 {
 "title": "Teacher of Maths",
