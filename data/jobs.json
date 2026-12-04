@@ -1,20 +1,20 @@
 {
-"updated": "2026-12-04T08:18+00:00",
+"updated": "2026-12-04T17:58+00:00",
 "jobs": [
 {
-"title": "Teacher of Science",
-"school": "Bohunt School Worthing",
-"town": "Worthing",
-"lat": 50.8233,
-"lon": -0.3734,
-"miles": 11.8,
+"title": "Teacher",
+"school": "Summerdown School",
+"town": "Eastbourne",
+"lat": 50.7918,
+"lon": 0.2754,
+"miles": 17.5,
 "pay": "£34,069 – £46,940",
-"posted": "2026-11-27",
-"closes": "2026-12-11T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-6b0adea7-692d-4121-b2e3-f7daf797e8d6",
+"posted": "2026-12-02",
+"closes": "2027-01-04T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-summerdown-school",
 "kind": "teach",
-"primary": false,
-"website": "http://www.bohuntworthing.com"
+"primary": true,
+"website": "http://www.thesouthfieldtrust.com"
 },
 {
 "title": "Teacher",
@@ -30,6 +30,21 @@
 "kind": "teach",
 "primary": true,
 "website": "http://www.oakwoodprimaryacademy.org"
+},
+{
+"title": "Teacher of Science",
+"school": "Bohunt School Worthing",
+"town": "Worthing",
+"lat": 50.8233,
+"lon": -0.3734,
+"miles": 11.8,
+"pay": "£34,069 – £46,940",
+"posted": "2026-11-27",
+"closes": "2026-12-11T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-6b0adea7-692d-4121-b2e3-f7daf797e8d6",
+"kind": "teach",
+"primary": false,
+"website": "http://www.bohuntworthing.com"
 },
 {
 "title": "Teacher of Media and Film Studies",
@@ -62,21 +77,6 @@
 "website": "https://public.dorothy-stringer.co.uk/ds/Pages/Home.aspx"
 },
 {
-"title": "Teacher of Science",
-"school": "Peacehaven Community School",
-"town": "Peacehaven",
-"lat": 50.7961,
-"lon": 0.0031,
-"miles": 6.7,
-"pay": "£34,069 – £52,835",
-"posted": "2026-11-24",
-"closes": "2026-12-08T15:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-6f96b661-5a27-495a-bb27-ca86bbaffe38",
-"kind": "teach",
-"primary": false,
-"website": "http://www.phcs.org.uk/"
-},
-{
 "title": "SENCO & Targeted Provision Lead",
 "school": "St Mary's School",
 "town": "Heathfield",
@@ -105,6 +105,21 @@
 "kind": "teach",
 "primary": true,
 "website": "http://www.southgateprimary.co.uk"
+},
+{
+"title": "Teacher of Science",
+"school": "Peacehaven Community School",
+"town": "Peacehaven",
+"lat": 50.7961,
+"lon": 0.0031,
+"miles": 6.7,
+"pay": "£34,069 – £52,835",
+"posted": "2026-11-24",
+"closes": "2026-12-08T15:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-6f96b661-5a27-495a-bb27-ca86bbaffe38",
+"kind": "teach",
+"primary": false,
+"website": "http://www.phcs.org.uk/"
 },
 {
 "title": "Teacher of KS3 / KS4 Computing",
@@ -165,36 +180,6 @@
 "kind": "lead",
 "primary": true,
 "website": "http://www.st-marks.w-sussex.sch.uk"
-},
-{
-"title": "SEND Teacher",
-"school": "Ifield Community College",
-"town": "Crawley",
-"lat": 51.1177,
-"lon": -0.2099,
-"miles": 18.2,
-"pay": "£35,602 – £54,328",
-"posted": "2026-11-10",
-"closes": "2026-12-04T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/send-teacher-ifield-community-college",
-"kind": "teach",
-"primary": false,
-"website": "https://ifieldcc.org.uk"
-},
-{
-"title": "Teacher of Design Technology",
-"school": "Ifield Community College",
-"town": "Crawley",
-"lat": 51.1177,
-"lon": -0.2099,
-"miles": 18.2,
-"pay": "£35,602 – £54,328",
-"posted": "2026-11-10",
-"closes": "2026-12-04T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-design-technology-ifield-community-college-crawley-west-sussex",
-"kind": "teach",
-"primary": false,
-"website": "https://ifieldcc.org.uk"
 },
 {
 "title": "Teacher of Maths",
