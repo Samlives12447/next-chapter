@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T14:22+00:00",
+"updated": "2026-12-05T23:16+00:00",
 "jobs": [
 {
 "title": "Teacher",
@@ -15,6 +15,21 @@
 "kind": "teach",
 "primary": true,
 "website": "http://www.thesouthfieldtrust.com"
+},
+{
+"title": "Teacher",
+"school": "Oakwood Primary Academy",
+"town": "Eastbourne",
+"lat": 50.8048,
+"lon": 0.2687,
+"miles": 17.0,
+"pay": "M1 £34,069 – M6 £46,940",
+"posted": "2026-11-27",
+"closes": "2026-12-07T09:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-oakwood-primary-academy",
+"kind": "teach",
+"primary": true,
+"website": "http://www.oakwoodprimaryacademy.org"
 },
 {
 "title": "Teacher of Media and Film Studies",
@@ -62,21 +77,6 @@
 "website": "http://www.phcs.org.uk/"
 },
 {
-"title": "SENCO & Targeted Provision Lead",
-"school": "St Mary's School",
-"town": "Heathfield",
-"lat": 50.9409,
-"lon": 0.2488,
-"miles": 16.6,
-"pay": "",
-"posted": "2026-11-24",
-"closes": "2026-12-11T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/senco-targeted-provision-lead",
-"kind": "teach",
-"primary": false,
-"website": "http://www.sabden.org.uk"
-},
-{
 "title": "Level 3 Nursery Practitioner",
 "school": "Southgate Primary",
 "town": "Crawley",
@@ -90,6 +90,21 @@
 "kind": "teach",
 "primary": true,
 "website": "http://www.southgateprimary.co.uk"
+},
+{
+"title": "SENCO & Targeted Provision Lead",
+"school": "St Mary's School",
+"town": "Heathfield",
+"lat": 50.9409,
+"lon": 0.2488,
+"miles": 16.6,
+"pay": "",
+"posted": "2026-11-24",
+"closes": "2026-12-11T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/senco-targeted-provision-lead",
+"kind": "teach",
+"primary": false,
+"website": "http://www.sabden.org.uk"
 },
 {
 "title": "Teacher of KS3 / KS4 Computing",
