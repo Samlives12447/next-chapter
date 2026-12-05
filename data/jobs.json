@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T02:55+00:00",
+"updated": "2026-12-05T14:22+00:00",
 "jobs": [
 {
 "title": "Teacher",
@@ -15,36 +15,6 @@
 "kind": "teach",
 "primary": true,
 "website": "http://www.thesouthfieldtrust.com"
-},
-{
-"title": "Teacher with SMT Responsibilities",
-"school": "Hazel Court School",
-"town": "Eastbourne",
-"lat": 50.8117,
-"lon": 0.2925,
-"miles": 17.9,
-"pay": "£38,400 – £46,940 TLR2 Allowance",
-"posted": "2026-12-02",
-"closes": "2027-02-04T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-with-smt-responsibilities",
-"kind": "teach",
-"primary": false,
-"website": "http://www.thesouthfieldtrust.com"
-},
-{
-"title": "Teacher",
-"school": "Oakwood Primary Academy",
-"town": "Eastbourne",
-"lat": 50.8048,
-"lon": 0.2687,
-"miles": 17.0,
-"pay": "M1 £34,069 – M6 £46,940",
-"posted": "2026-11-27",
-"closes": "2026-12-07T09:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-oakwood-primary-academy",
-"kind": "teach",
-"primary": true,
-"website": "http://www.oakwoodprimaryacademy.org"
 },
 {
 "title": "Teacher of Media and Film Studies",
@@ -77,19 +47,19 @@
 "website": "https://public.dorothy-stringer.co.uk/ds/Pages/Home.aspx"
 },
 {
-"title": "Level 3 Nursery Practitioner",
-"school": "Southgate Primary",
-"town": "Crawley",
-"lat": 51.1058,
-"lon": -0.1904,
-"miles": 17.2,
-"pay": "£22,425.08",
+"title": "Teacher of Science",
+"school": "Peacehaven Community School",
+"town": "Peacehaven",
+"lat": 50.7961,
+"lon": 0.0031,
+"miles": 6.7,
+"pay": "£34,069 – £52,835",
 "posted": "2026-11-24",
-"closes": "2026-12-13T23:59",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/level-3-nursery-practitioner-southgate-primary",
+"closes": "2026-12-08T15:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-6f96b661-5a27-495a-bb27-ca86bbaffe38",
 "kind": "teach",
-"primary": true,
-"website": "http://www.southgateprimary.co.uk"
+"primary": false,
+"website": "http://www.phcs.org.uk/"
 },
 {
 "title": "SENCO & Targeted Provision Lead",
@@ -107,19 +77,19 @@
 "website": "http://www.sabden.org.uk"
 },
 {
-"title": "Teacher of Science",
-"school": "Peacehaven Community School",
-"town": "Peacehaven",
-"lat": 50.7961,
-"lon": 0.0031,
-"miles": 6.7,
-"pay": "£34,069 – £52,835",
+"title": "Level 3 Nursery Practitioner",
+"school": "Southgate Primary",
+"town": "Crawley",
+"lat": 51.1058,
+"lon": -0.1904,
+"miles": 17.2,
+"pay": "£22,425.08",
 "posted": "2026-11-24",
-"closes": "2026-12-08T15:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-6f96b661-5a27-495a-bb27-ca86bbaffe38",
+"closes": "2026-12-13T23:59",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/level-3-nursery-practitioner-southgate-primary",
 "kind": "teach",
-"primary": false,
-"website": "http://www.phcs.org.uk/"
+"primary": true,
+"website": "http://www.southgateprimary.co.uk"
 },
 {
 "title": "Teacher of KS3 / KS4 Computing",
