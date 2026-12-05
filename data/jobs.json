@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T17:58+00:00",
+"updated": "2026-12-05T02:55+00:00",
 "jobs": [
 {
 "title": "Teacher",
@@ -17,6 +17,21 @@
 "website": "http://www.thesouthfieldtrust.com"
 },
 {
+"title": "Teacher with SMT Responsibilities",
+"school": "Hazel Court School",
+"town": "Eastbourne",
+"lat": 50.8117,
+"lon": 0.2925,
+"miles": 17.9,
+"pay": "£38,400 – £46,940 TLR2 Allowance",
+"posted": "2026-12-02",
+"closes": "2027-02-04T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-with-smt-responsibilities",
+"kind": "teach",
+"primary": false,
+"website": "http://www.thesouthfieldtrust.com"
+},
+{
 "title": "Teacher",
 "school": "Oakwood Primary Academy",
 "town": "Eastbourne",
@@ -30,21 +45,6 @@
 "kind": "teach",
 "primary": true,
 "website": "http://www.oakwoodprimaryacademy.org"
-},
-{
-"title": "Teacher of Science",
-"school": "Bohunt School Worthing",
-"town": "Worthing",
-"lat": 50.8233,
-"lon": -0.3734,
-"miles": 11.8,
-"pay": "£34,069 – £46,940",
-"posted": "2026-11-27",
-"closes": "2026-12-11T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-6b0adea7-692d-4121-b2e3-f7daf797e8d6",
-"kind": "teach",
-"primary": false,
-"website": "http://www.bohuntworthing.com"
 },
 {
 "title": "Teacher of Media and Film Studies",
@@ -77,21 +77,6 @@
 "website": "https://public.dorothy-stringer.co.uk/ds/Pages/Home.aspx"
 },
 {
-"title": "SENCO & Targeted Provision Lead",
-"school": "St Mary's School",
-"town": "Heathfield",
-"lat": 50.9409,
-"lon": 0.2488,
-"miles": 16.6,
-"pay": "",
-"posted": "2026-11-24",
-"closes": "2026-12-11T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/senco-targeted-provision-lead",
-"kind": "teach",
-"primary": false,
-"website": "http://www.sabden.org.uk"
-},
-{
 "title": "Level 3 Nursery Practitioner",
 "school": "Southgate Primary",
 "town": "Crawley",
@@ -105,6 +90,21 @@
 "kind": "teach",
 "primary": true,
 "website": "http://www.southgateprimary.co.uk"
+},
+{
+"title": "SENCO & Targeted Provision Lead",
+"school": "St Mary's School",
+"town": "Heathfield",
+"lat": 50.9409,
+"lon": 0.2488,
+"miles": 16.6,
+"pay": "",
+"posted": "2026-11-24",
+"closes": "2026-12-11T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/senco-targeted-provision-lead",
+"kind": "teach",
+"primary": false,
+"website": "http://www.sabden.org.uk"
 },
 {
 "title": "Teacher of Science",
