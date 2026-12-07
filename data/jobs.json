@@ -1,35 +1,20 @@
 {
-"updated": "2026-12-06T23:22+00:00",
+"updated": "2026-12-07T17:00+00:00",
 "jobs": [
 {
-"title": "Teacher",
-"school": "Summerdown School",
-"town": "Eastbourne",
-"lat": 50.7918,
-"lon": 0.2754,
-"miles": 17.5,
+"title": "Teacher of Science",
+"school": "Bohunt School Worthing",
+"town": "Worthing",
+"lat": 50.8233,
+"lon": -0.3734,
+"miles": 11.8,
 "pay": "£34,069 – £46,940",
-"posted": "2026-12-02",
-"closes": "2027-01-04T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-summerdown-school",
-"kind": "teach",
-"primary": true,
-"website": "http://www.thesouthfieldtrust.com"
-},
-{
-"title": "Teacher of Media and Film Studies",
-"school": "Uckfield College",
-"town": "Uckfield",
-"lat": 50.9754,
-"lon": 0.1036,
-"miles": 12.2,
-"pay": "£34,069 to £52,835",
-"posted": "2026-11-26",
-"closes": "2026-12-07T09:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-media-and-film-studies-uckfield-college",
+"posted": "2026-11-27",
+"closes": "2026-12-11T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-6b0adea7-692d-4121-b2e3-f7daf797e8d6",
 "kind": "teach",
 "primary": false,
-"website": "http://www.uckfield.college"
+"website": "http://www.bohuntworthing.com"
 },
 {
 "title": "Alternative Curriculum Teacher (Offsite Provision)",
@@ -62,21 +47,6 @@
 "website": "http://www.sabden.org.uk"
 },
 {
-"title": "Level 3 Nursery Practitioner",
-"school": "Southgate Primary",
-"town": "Crawley",
-"lat": 51.1058,
-"lon": -0.1904,
-"miles": 17.2,
-"pay": "£22,425.08",
-"posted": "2026-11-24",
-"closes": "2026-12-13T23:59",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/level-3-nursery-practitioner-southgate-primary",
-"kind": "teach",
-"primary": true,
-"website": "http://www.southgateprimary.co.uk"
-},
-{
 "title": "Teacher of Science",
 "school": "Peacehaven Community School",
 "town": "Peacehaven",
@@ -92,19 +62,19 @@
 "website": "http://www.phcs.org.uk/"
 },
 {
-"title": "Teacher of KS3 / KS4 Computing",
-"school": "The Forest School",
-"town": "Horsham",
-"lat": 51.0588,
-"lon": -0.3081,
-"miles": 16.1,
-"pay": "",
-"posted": "2026-11-20",
-"closes": "2026-12-07T09:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-ks3-ks4-computing",
+"title": "Level 3 Nursery Practitioner",
+"school": "Southgate Primary",
+"town": "Crawley",
+"lat": 51.1058,
+"lon": -0.1904,
+"miles": 17.2,
+"pay": "£22,425.08",
+"posted": "2026-11-24",
+"closes": "2026-12-13T23:59",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/level-3-nursery-practitioner-southgate-primary",
 "kind": "teach",
-"primary": false,
-"website": "http://www.theforestschool.com/"
+"primary": true,
+"website": "http://www.southgateprimary.co.uk"
 },
 {
 "title": "Headteacher",
@@ -120,21 +90,6 @@
 "kind": "lead",
 "primary": false,
 "website": "https://www.holytrinitycrawley.org.uk/"
-},
-{
-"title": "SEND Class Teacher",
-"school": "Moulsecoomb Primary School",
-"town": "Brighton",
-"lat": 50.8495,
-"lon": -0.1107,
-"miles": 0.9,
-"pay": "National Teachers Main & Upper Payscales plus SEND Allowance",
-"posted": "2026-11-16",
-"closes": "2026-12-06T23:59",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/send-class-teacher-moulsecoomb-primary-school",
-"kind": "teach",
-"primary": true,
-"website": "https://www.moulsecoomb.brighton-hove.sch.uk/"
 },
 {
 "title": "Headteacher",
