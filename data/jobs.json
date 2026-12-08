@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T17:00+00:00",
+"updated": "2026-12-08T05:41+00:00",
 "jobs": [
 {
 "title": "Teacher of Science",
@@ -47,21 +47,6 @@
 "website": "http://www.sabden.org.uk"
 },
 {
-"title": "Teacher of Science",
-"school": "Peacehaven Community School",
-"town": "Peacehaven",
-"lat": 50.7961,
-"lon": 0.0031,
-"miles": 6.7,
-"pay": "£34,069 – £52,835",
-"posted": "2026-11-24",
-"closes": "2026-12-08T15:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-6f96b661-5a27-495a-bb27-ca86bbaffe38",
-"kind": "teach",
-"primary": false,
-"website": "http://www.phcs.org.uk/"
-},
-{
 "title": "Level 3 Nursery Practitioner",
 "school": "Southgate Primary",
 "town": "Crawley",
@@ -75,6 +60,21 @@
 "kind": "teach",
 "primary": true,
 "website": "http://www.southgateprimary.co.uk"
+},
+{
+"title": "Teacher of Science",
+"school": "Peacehaven Community School",
+"town": "Peacehaven",
+"lat": 50.7961,
+"lon": 0.0031,
+"miles": 6.7,
+"pay": "£34,069 – £52,835",
+"posted": "2026-11-24",
+"closes": "2026-12-08T15:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-6f96b661-5a27-495a-bb27-ca86bbaffe38",
+"kind": "teach",
+"primary": false,
+"website": "http://www.phcs.org.uk/"
 },
 {
 "title": "Headteacher",
