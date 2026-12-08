@@ -1,6 +1,51 @@
 {
-"updated": "2026-12-08T05:41+00:00",
+"updated": "2026-12-08T21:22+00:00",
 "jobs": [
+{
+"title": "Science Teacher",
+"school": "The Littlehampton Academy",
+"town": "Littlehampton",
+"lat": 50.8148,
+"lon": -0.5353,
+"miles": 18.8,
+"pay": "£34,069 – £52,835",
+"posted": "2026-12-07",
+"closes": "2027-01-04T23:59",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/science-teacher-9ab85ff3-50c2-4b59-8ddc-75b8b9e1eeb5",
+"kind": "teach",
+"primary": false,
+"website": "http://www.tla.woodard.co.uk/"
+},
+{
+"title": "Teacher",
+"school": "Summerdown School",
+"town": "Eastbourne",
+"lat": 50.7918,
+"lon": 0.2754,
+"miles": 17.5,
+"pay": "£34,069 – £46,940",
+"posted": "2026-12-02",
+"closes": "2027-01-04T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-summerdown-school",
+"kind": "teach",
+"primary": true,
+"website": "http://www.thesouthfieldtrust.com"
+},
+{
+"title": "Teacher of Social Studies",
+"school": "Cardinal Newman Catholic School",
+"town": "Hove",
+"lat": 50.8368,
+"lon": -0.1583,
+"miles": 2.7,
+"pay": "",
+"posted": "2026-12-02",
+"closes": "2027-01-11T09:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-social-studies-cardinal-newman-catholic-school-hove-east-sussex",
+"kind": "teach",
+"primary": false,
+"website": "http://www.cncs.co.uk/"
+},
 {
 "title": "Teacher of Science",
 "school": "Bohunt School Worthing",
@@ -60,21 +105,6 @@
 "kind": "teach",
 "primary": true,
 "website": "http://www.southgateprimary.co.uk"
-},
-{
-"title": "Teacher of Science",
-"school": "Peacehaven Community School",
-"town": "Peacehaven",
-"lat": 50.7961,
-"lon": 0.0031,
-"miles": 6.7,
-"pay": "£34,069 – £52,835",
-"posted": "2026-11-24",
-"closes": "2026-12-08T15:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-6f96b661-5a27-495a-bb27-ca86bbaffe38",
-"kind": "teach",
-"primary": false,
-"website": "http://www.phcs.org.uk/"
 },
 {
 "title": "Headteacher",
