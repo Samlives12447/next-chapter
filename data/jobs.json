@@ -1,20 +1,20 @@
 {
-"updated": "2026-12-08T21:22+00:00",
+"updated": "2026-12-09T18:58+00:00",
 "jobs": [
 {
-"title": "Science Teacher",
-"school": "The Littlehampton Academy",
-"town": "Littlehampton",
-"lat": 50.8148,
-"lon": -0.5353,
-"miles": 18.8,
-"pay": "£34,069 – £52,835",
-"posted": "2026-12-07",
-"closes": "2027-01-04T23:59",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/science-teacher-9ab85ff3-50c2-4b59-8ddc-75b8b9e1eeb5",
+"title": "Class Teacher",
+"school": "Northlands Wood Primary Academy",
+"town": "Haywards Heath",
+"lat": 50.9948,
+"lon": -0.0814,
+"miles": 9.3,
+"pay": "TMS/UPS",
+"posted": "2026-12-03",
+"closes": "2027-01-14T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/class-teacher-northlands-wood-primary-academy-haywards-heath-west-sussex",
 "kind": "teach",
-"primary": false,
-"website": "http://www.tla.woodard.co.uk/"
+"primary": true,
+"website": "http://www.northlandswood.co.uk"
 },
 {
 "title": "Teacher",
@@ -29,6 +29,21 @@
 "url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-summerdown-school",
 "kind": "teach",
 "primary": true,
+"website": "http://www.thesouthfieldtrust.com"
+},
+{
+"title": "Teacher with SMT Responsibilities",
+"school": "Hazel Court School",
+"town": "Eastbourne",
+"lat": 50.8117,
+"lon": 0.2925,
+"miles": 17.9,
+"pay": "£38,400 – £46,940 TLR2 Allowance",
+"posted": "2026-12-02",
+"closes": "2027-02-04T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-with-smt-responsibilities",
+"kind": "teach",
+"primary": false,
 "website": "http://www.thesouthfieldtrust.com"
 },
 {
@@ -62,19 +77,19 @@
 "website": "http://www.bohuntworthing.com"
 },
 {
-"title": "Alternative Curriculum Teacher (Offsite Provision)",
-"school": "Dorothy Stringer School",
-"town": "Brighton",
-"lat": 50.8489,
-"lon": -0.1434,
-"miles": 1.7,
-"pay": "",
-"posted": "2026-11-25",
-"closes": "2026-12-09T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/alternative-curriculum-teacher-offsite-provision",
+"title": "Level 3 Nursery Practitioner",
+"school": "Southgate Primary",
+"town": "Crawley",
+"lat": 51.1058,
+"lon": -0.1904,
+"miles": 17.2,
+"pay": "£22,425.08",
+"posted": "2026-11-24",
+"closes": "2026-12-13T23:59",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/level-3-nursery-practitioner-southgate-primary",
 "kind": "teach",
-"primary": false,
-"website": "https://public.dorothy-stringer.co.uk/ds/Pages/Home.aspx"
+"primary": true,
+"website": "http://www.southgateprimary.co.uk"
 },
 {
 "title": "SENCO & Targeted Provision Lead",
@@ -90,21 +105,6 @@
 "kind": "teach",
 "primary": false,
 "website": "http://www.sabden.org.uk"
-},
-{
-"title": "Level 3 Nursery Practitioner",
-"school": "Southgate Primary",
-"town": "Crawley",
-"lat": 51.1058,
-"lon": -0.1904,
-"miles": 17.2,
-"pay": "£22,425.08",
-"posted": "2026-11-24",
-"closes": "2026-12-13T23:59",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/level-3-nursery-practitioner-southgate-primary",
-"kind": "teach",
-"primary": true,
-"website": "http://www.southgateprimary.co.uk"
 },
 {
 "title": "Headteacher",
