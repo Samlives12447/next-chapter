@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T09:37+00:00",
+"updated": "2026-12-11T06:36+00:00",
 "jobs": [
 {
 "title": "Science Teacher",
@@ -17,19 +17,19 @@
 "website": "http://www.tla.woodard.co.uk/"
 },
 {
-"title": "Teacher",
-"school": "Summerdown School",
-"town": "Eastbourne",
-"lat": 50.7918,
-"lon": 0.2754,
-"miles": 17.5,
-"pay": "£34,069 – £46,940",
-"posted": "2026-12-02",
-"closes": "2027-01-04T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-summerdown-school",
+"title": "Class Teacher",
+"school": "Northlands Wood Primary Academy",
+"town": "Haywards Heath",
+"lat": 50.9948,
+"lon": -0.0814,
+"miles": 9.3,
+"pay": "TMS/UPS",
+"posted": "2026-12-03",
+"closes": "2027-01-14T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/class-teacher-northlands-wood-primary-academy-haywards-heath-west-sussex",
 "kind": "teach",
 "primary": true,
-"website": "http://www.thesouthfieldtrust.com"
+"website": "http://www.northlandswood.co.uk"
 },
 {
 "title": "Teacher of Social Studies",
@@ -59,6 +59,21 @@
 "url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-with-smt-responsibilities",
 "kind": "teach",
 "primary": false,
+"website": "http://www.thesouthfieldtrust.com"
+},
+{
+"title": "Teacher",
+"school": "Summerdown School",
+"town": "Eastbourne",
+"lat": 50.7918,
+"lon": 0.2754,
+"miles": 17.5,
+"pay": "£34,069 – £46,940",
+"posted": "2026-12-02",
+"closes": "2027-01-04T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-summerdown-school",
+"kind": "teach",
+"primary": true,
 "website": "http://www.thesouthfieldtrust.com"
 },
 {
