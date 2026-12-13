@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T20:44+00:00",
+"updated": "2026-12-13T09:07+00:00",
 "jobs": [
 {
 "title": "Assistant Headteacher (Up to one year maternity cover)",
@@ -92,19 +92,19 @@
 "website": "http://www.northlandswood.co.uk"
 },
 {
-"title": "Teacher of Social Studies",
-"school": "Cardinal Newman Catholic School",
-"town": "Hove",
-"lat": 50.8368,
-"lon": -0.1583,
-"miles": 2.7,
-"pay": "",
+"title": "Teacher",
+"school": "Summerdown School",
+"town": "Eastbourne",
+"lat": 50.7918,
+"lon": 0.2754,
+"miles": 17.5,
+"pay": "£34,069 – £46,940",
 "posted": "2026-12-02",
-"closes": "2027-01-11T09:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-social-studies-cardinal-newman-catholic-school-hove-east-sussex",
+"closes": "2027-01-04T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-summerdown-school",
 "kind": "teach",
-"primary": false,
-"website": "http://www.cncs.co.uk/"
+"primary": true,
+"website": "http://www.thesouthfieldtrust.com"
 },
 {
 "title": "Teacher with SMT Responsibilities",
@@ -122,19 +122,19 @@
 "website": "http://www.thesouthfieldtrust.com"
 },
 {
-"title": "Teacher",
-"school": "Summerdown School",
-"town": "Eastbourne",
-"lat": 50.7918,
-"lon": 0.2754,
-"miles": 17.5,
-"pay": "£34,069 – £46,940",
+"title": "Teacher of Social Studies",
+"school": "Cardinal Newman Catholic School",
+"town": "Hove",
+"lat": 50.8368,
+"lon": -0.1583,
+"miles": 2.7,
+"pay": "",
 "posted": "2026-12-02",
-"closes": "2027-01-04T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-summerdown-school",
+"closes": "2027-01-11T09:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-social-studies-cardinal-newman-catholic-school-hove-east-sussex",
 "kind": "teach",
-"primary": true,
-"website": "http://www.thesouthfieldtrust.com"
+"primary": false,
+"website": "http://www.cncs.co.uk/"
 },
 {
 "title": "Level 3 Nursery Practitioner",
