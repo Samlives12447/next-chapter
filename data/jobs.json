@@ -1,36 +1,6 @@
 {
-"updated": "2026-12-14T00:55+00:00",
+"updated": "2026-12-14T22:39+00:00",
 "jobs": [
-{
-"title": "Assistant Headteacher (Up to one year maternity cover)",
-"school": "The Windmills Junior School",
-"town": "Hassocks",
-"lat": 50.9201,
-"lon": -0.1356,
-"miles": 4.2,
-"pay": "",
-"posted": "2026-12-11",
-"closes": "2027-02-01T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/assistant-headteacher-up-to-one-year-maternity-cover",
-"kind": "lead",
-"primary": true,
-"website": "http://www.windmills.w-sussex.sch.uk"
-},
-{
-"title": "Associate Assistant Head of Behaviour and Operations (Hastings)",
-"school": "East Sussex Academy",
-"town": "Hailsham",
-"lat": 50.8549,
-"lon": 0.248,
-"miles": 15.7,
-"pay": "From £38,520 to £42,501 actual (From £43,993 to £48,540 FTE)",
-"posted": "2026-12-11",
-"closes": "2027-01-13T08:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/associate-assistant-head-of-behaviour-and-operations-hastings",
-"kind": "lead",
-"primary": true,
-"website": "http://eastsussex.lseat.org.uk"
-},
 {
 "title": "Vocational Teacher of Skilled Subject/s",
 "school": "East Sussex Academy",
