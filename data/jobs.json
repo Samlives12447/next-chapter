@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T09:07+00:00",
+"updated": "2026-12-14T00:55+00:00",
 "jobs": [
 {
 "title": "Assistant Headteacher (Up to one year maternity cover)",
@@ -107,21 +107,6 @@
 "website": "http://www.thesouthfieldtrust.com"
 },
 {
-"title": "Teacher with SMT Responsibilities",
-"school": "Hazel Court School",
-"town": "Eastbourne",
-"lat": 50.8117,
-"lon": 0.2925,
-"miles": 17.9,
-"pay": "£38,400 – £46,940 TLR2 Allowance",
-"posted": "2026-12-02",
-"closes": "2027-02-04T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-with-smt-responsibilities",
-"kind": "teach",
-"primary": false,
-"website": "http://www.thesouthfieldtrust.com"
-},
-{
 "title": "Teacher of Social Studies",
 "school": "Cardinal Newman Catholic School",
 "town": "Hove",
@@ -137,19 +122,19 @@
 "website": "http://www.cncs.co.uk/"
 },
 {
-"title": "Level 3 Nursery Practitioner",
-"school": "Southgate Primary",
-"town": "Crawley",
-"lat": 51.1058,
-"lon": -0.1904,
-"miles": 17.2,
-"pay": "£22,425.08",
-"posted": "2026-11-24",
-"closes": "2026-12-13T23:59",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/level-3-nursery-practitioner-southgate-primary",
+"title": "Teacher with SMT Responsibilities",
+"school": "Hazel Court School",
+"town": "Eastbourne",
+"lat": 50.8117,
+"lon": 0.2925,
+"miles": 17.9,
+"pay": "£38,400 – £46,940 TLR2 Allowance",
+"posted": "2026-12-02",
+"closes": "2027-02-04T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-with-smt-responsibilities",
 "kind": "teach",
-"primary": true,
-"website": "http://www.southgateprimary.co.uk"
+"primary": false,
+"website": "http://www.thesouthfieldtrust.com"
 },
 {
 "title": "Headteacher",
