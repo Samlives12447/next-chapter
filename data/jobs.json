@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T17:38+00:00",
+"updated": "2026-12-19T23:53+00:00",
 "jobs": [
 {
 "title": "Level 2 Nursery Practitioner",
@@ -47,51 +47,6 @@
 "website": "http://www.hailsham-academy.org"
 },
 {
-"title": "Principal",
-"school": "Cardinal Newman Catholic School",
-"town": "Hove",
-"lat": 50.8368,
-"lon": -0.1583,
-"miles": 2.7,
-"pay": "",
-"posted": "2026-12-17",
-"closes": "2027-01-18T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/principal-cardinal-newman-catholic-school",
-"kind": "lead",
-"primary": false,
-"website": "http://www.cncs.co.uk/"
-},
-{
-"title": "Inclusion Manager / SENCo",
-"school": "Bevendean Primary School and Nursery",
-"town": "Brighton",
-"lat": 50.8419,
-"lon": -0.0993,
-"miles": 1.5,
-"pay": "£51773 – £57137",
-"posted": "2026-12-17",
-"closes": "2027-01-21T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/inclusion-manager-senco-bevendean-primary-school-and-nursery",
-"kind": "lead",
-"primary": true,
-"website": "https://www.bevendeanprimaryschoolandnursery.co.uk/"
-},
-{
-"title": "Curriculum Lead Technology",
-"school": "Heathfield Community College",
-"town": "Heathfield",
-"lat": 50.968,
-"lon": 0.2765,
-"miles": 18.4,
-"pay": "",
-"posted": "2026-12-16",
-"closes": "2027-01-22T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/curriculum-lead-technology-heathfield-community-college",
-"kind": "lead",
-"primary": false,
-"website": "http://www.heathfieldcc.co.uk"
-},
-{
 "title": "Director of Studies for Maths",
 "school": "Shoreham Academy",
 "town": "Shoreham-by-Sea",
@@ -107,19 +62,34 @@
 "website": "http://www.shoreham-academy.org"
 },
 {
-"title": "Class Teacher",
-"school": "Milton Mount Primary School",
-"town": "Crawley",
-"lat": 51.1265,
-"lon": -0.1549,
-"miles": 18.4,
-"pay": "MPS/UPS Fringe",
+"title": "Teacher of Science",
+"school": "The Forest School",
+"town": "Horsham",
+"lat": 51.0588,
+"lon": -0.3081,
+"miles": 16.1,
+"pay": "",
 "posted": "2026-12-14",
 "closes": "2027-01-18T09:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/class-teacher-39d8765e-4be9-45b0-b206-351c90f0098b",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-fa30be8c-e22d-456b-98c6-d8334da306c9",
 "kind": "teach",
+"primary": false,
+"website": "http://www.theforestschool.com/"
+},
+{
+"title": "Associate Assistant Head of Behaviour and Operations (Hastings)",
+"school": "East Sussex Academy",
+"town": "Hailsham",
+"lat": 50.8549,
+"lon": 0.248,
+"miles": 15.7,
+"pay": "From £38,520 to £42,501 actual (From £43,993 to £48,540 FTE)",
+"posted": "2026-12-11",
+"closes": "2027-01-13T08:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/associate-assistant-head-of-behaviour-and-operations-hastings",
+"kind": "lead",
 "primary": true,
-"website": "http://www.miltonmount.co.uk"
+"website": "http://eastsussex.lseat.org.uk"
 },
 {
 "title": "Associate Assistant Head of Behaviour and Operations (Newhaven)",
@@ -137,21 +107,6 @@
 "website": "http://eastsussex.lseat.org.uk"
 },
 {
-"title": "Assistant Headteacher (Up to one year maternity cover)",
-"school": "The Windmills Junior School",
-"town": "Hassocks",
-"lat": 50.9201,
-"lon": -0.1356,
-"miles": 4.2,
-"pay": "",
-"posted": "2026-12-11",
-"closes": "2027-02-01T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/assistant-headteacher-up-to-one-year-maternity-cover",
-"kind": "lead",
-"primary": true,
-"website": "http://www.windmills.w-sussex.sch.uk"
-},
-{
 "title": "Science Teacher",
 "school": "The Littlehampton Academy",
 "town": "Littlehampton",
@@ -165,21 +120,6 @@
 "kind": "teach",
 "primary": false,
 "website": "http://www.tla.woodard.co.uk/"
-},
-{
-"title": "Teacher of Social Studies",
-"school": "Cardinal Newman Catholic School",
-"town": "Hove",
-"lat": 50.8368,
-"lon": -0.1583,
-"miles": 2.7,
-"pay": "",
-"posted": "2026-12-02",
-"closes": "2027-01-11T09:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-social-studies-cardinal-newman-catholic-school-hove-east-sussex",
-"kind": "teach",
-"primary": false,
-"website": "http://www.cncs.co.uk/"
 },
 {
 "title": "Teacher",
