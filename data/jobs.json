@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T10:50+00:00",
+"updated": "2026-12-20T17:46+00:00",
 "jobs": [
 {
 "title": "Level 2 Nursery Practitioner",
@@ -77,19 +77,19 @@
 "website": "http://www.heathfieldcc.co.uk"
 },
 {
-"title": "Class Teacher",
-"school": "Milton Mount Primary School",
-"town": "Crawley",
-"lat": 51.1265,
-"lon": -0.1549,
-"miles": 18.4,
-"pay": "MPS/UPS Fringe",
+"title": "Teacher of Science",
+"school": "The Forest School",
+"town": "Horsham",
+"lat": 51.0588,
+"lon": -0.3081,
+"miles": 16.1,
+"pay": "",
 "posted": "2026-12-14",
 "closes": "2027-01-18T09:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/class-teacher-39d8765e-4be9-45b0-b206-351c90f0098b",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-fa30be8c-e22d-456b-98c6-d8334da306c9",
 "kind": "teach",
-"primary": true,
-"website": "http://www.miltonmount.co.uk"
+"primary": false,
+"website": "http://www.theforestschool.com/"
 },
 {
 "title": "Associate Assistant Head of Behaviour and Operations (Hastings)",
@@ -122,6 +122,36 @@
 "website": "http://www.windmills.w-sussex.sch.uk"
 },
 {
+"title": "Associate Assistant Head of Behaviour and Operations (Newhaven)",
+"school": "East Sussex Academy",
+"town": "Hailsham",
+"lat": 50.8549,
+"lon": 0.248,
+"miles": 15.7,
+"pay": "From £38,520 to £42,501 actual (From £43,993 to £48,540 FTE)",
+"posted": "2026-12-11",
+"closes": "2027-01-13T08:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/associate-assistant-head-of-behaviour-and-operations-newhaven",
+"kind": "lead",
+"primary": true,
+"website": "http://eastsussex.lseat.org.uk"
+},
+{
+"title": "Vocational Teacher of Skilled Subject/s",
+"school": "East Sussex Academy",
+"town": "Hailsham",
+"lat": 50.8549,
+"lon": 0.248,
+"miles": 15.7,
+"pay": "",
+"posted": "2026-12-11",
+"closes": "2027-01-04T08:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/vocational-teacher-of-skilled-subject-s",
+"kind": "teach",
+"primary": true,
+"website": "http://eastsussex.lseat.org.uk"
+},
+{
 "title": "KS2 Class Teacher (Temporary Maternity Cover)",
 "school": "The Laurels Primary School, Worthing",
 "town": "Worthing",
@@ -137,18 +167,33 @@
 "website": "http://www.laurelsprimary.co.uk"
 },
 {
-"title": "Teacher",
-"school": "Summerdown School",
+"title": "Teacher Hazel Court",
+"school": "Hazel Court School",
 "town": "Eastbourne",
-"lat": 50.7918,
-"lon": 0.2754,
-"miles": 17.5,
-"pay": "£34,069 – £46,940",
-"posted": "2026-12-02",
-"closes": "2027-01-04T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-summerdown-school",
+"lat": 50.8117,
+"lon": 0.2925,
+"miles": 17.9,
+"pay": "£34,069 – £46,940 SEN Allowance £2885",
+"posted": "2026-12-10",
+"closes": "2027-01-08T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-hazel-court",
 "kind": "teach",
-"primary": true,
+"primary": false,
+"website": "http://www.thesouthfieldtrust.com"
+},
+{
+"title": "Teacher with SMT Responsibilities",
+"school": "Hazel Court School",
+"town": "Eastbourne",
+"lat": 50.8117,
+"lon": 0.2925,
+"miles": 17.9,
+"pay": "£38,400 – £46,940 TLR2 Allowance",
+"posted": "2026-12-02",
+"closes": "2027-02-04T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-with-smt-responsibilities",
+"kind": "teach",
+"primary": false,
 "website": "http://www.thesouthfieldtrust.com"
 },
 {
@@ -165,6 +210,21 @@
 "kind": "teach",
 "primary": false,
 "website": "http://www.cncs.co.uk/"
+},
+{
+"title": "Teacher",
+"school": "Summerdown School",
+"town": "Eastbourne",
+"lat": 50.7918,
+"lon": 0.2754,
+"miles": 17.5,
+"pay": "£34,069 – £46,940",
+"posted": "2026-12-02",
+"closes": "2027-01-04T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-summerdown-school",
+"kind": "teach",
+"primary": true,
+"website": "http://www.thesouthfieldtrust.com"
 },
 {
 "title": "Level 3 Nursery Practitioner",
