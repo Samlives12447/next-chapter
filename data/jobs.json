@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T01:20+00:00",
+"updated": "2026-12-25T12:14+00:00",
 "jobs": [
 {
 "title": "PE Teacher - Secondary Alternative Provision (Newhaven)",
@@ -62,6 +62,21 @@
 "website": "http://www.southgateprimary.co.uk"
 },
 {
+"title": "Class Teacher",
+"school": "The Globe Primary Academy",
+"town": "Lancing",
+"lat": 50.8332,
+"lon": -0.3265,
+"miles": 9.6,
+"pay": "£36,042 – £50,956 Scale Point M2-UPS 2, Permanent, Full Time",
+"posted": "2026-12-17",
+"closes": "2027-02-01T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/class-teacher-the-globe-primary-academy",
+"kind": "teach",
+"primary": true,
+"website": "http://www.theglobeprimary.co.uk"
+},
+{
 "title": "Principal",
 "school": "Cardinal Newman Catholic School",
 "town": "Hove",
@@ -92,21 +107,6 @@
 "website": "https://www.bevendeanprimaryschoolandnursery.co.uk/"
 },
 {
-"title": "Class Teacher",
-"school": "The Globe Primary Academy",
-"town": "Lancing",
-"lat": 50.8332,
-"lon": -0.3265,
-"miles": 9.6,
-"pay": "£36,042 – £50,956 Scale Point M2-UPS 2, Permanent, Full Time",
-"posted": "2026-12-17",
-"closes": "2027-02-01T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/class-teacher-the-globe-primary-academy",
-"kind": "teach",
-"primary": true,
-"website": "http://www.theglobeprimary.co.uk"
-},
-{
 "title": "Curriculum Lead Technology",
 "school": "Heathfield Community College",
 "town": "Heathfield",
@@ -120,21 +120,6 @@
 "kind": "lead",
 "primary": false,
 "website": "http://www.heathfieldcc.co.uk"
-},
-{
-"title": "Director of Studies for Maths",
-"school": "Shoreham Academy",
-"town": "Shoreham-by-Sea",
-"lat": 50.836,
-"lon": -0.2475,
-"miles": 6.2,
-"pay": "£63,183 – £69,722",
-"posted": "2026-12-16",
-"closes": "2027-01-21T09:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/director-of-studies-for-maths-shoreham-academy-shoreham-by-sea-west-sussex",
-"kind": "teach",
-"primary": false,
-"website": "http://www.shoreham-academy.org"
 },
 {
 "title": "Class Teacher",
@@ -197,66 +182,6 @@
 "website": "http://www.windmills.w-sussex.sch.uk"
 },
 {
-"title": "Associate Assistant Head of Behaviour and Operations (Hastings)",
-"school": "East Sussex Academy",
-"town": "Hailsham",
-"lat": 50.8549,
-"lon": 0.248,
-"miles": 15.7,
-"pay": "From £38,520 to £42,501 actual (From £43,993 to £48,540 FTE)",
-"posted": "2026-12-11",
-"closes": "2027-01-13T08:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/associate-assistant-head-of-behaviour-and-operations-hastings",
-"kind": "lead",
-"primary": true,
-"website": "http://eastsussex.lseat.org.uk"
-},
-{
-"title": "Vocational Teacher of Skilled Subject/s",
-"school": "East Sussex Academy",
-"town": "Hailsham",
-"lat": 50.8549,
-"lon": 0.248,
-"miles": 15.7,
-"pay": "",
-"posted": "2026-12-11",
-"closes": "2027-01-04T08:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/vocational-teacher-of-skilled-subject-s",
-"kind": "teach",
-"primary": true,
-"website": "http://eastsussex.lseat.org.uk"
-},
-{
-"title": "KS2 Class Teacher (Temporary Maternity Cover)",
-"school": "The Laurels Primary School, Worthing",
-"town": "Worthing",
-"lat": 50.8282,
-"lon": -0.4268,
-"miles": 14.0,
-"pay": "",
-"posted": "2026-12-10",
-"closes": "2027-01-15T09:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/ks2-class-teacher-temporary-maternity-cover-the-laurels-primary-school-worthing",
-"kind": "teach",
-"primary": true,
-"website": "http://www.laurelsprimary.co.uk"
-},
-{
-"title": "Teacher Hazel Court",
-"school": "Hazel Court School",
-"town": "Eastbourne",
-"lat": 50.8117,
-"lon": 0.2925,
-"miles": 17.9,
-"pay": "£34,069 – £46,940 SEN Allowance £2885",
-"posted": "2026-12-10",
-"closes": "2027-01-08T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-hazel-court",
-"kind": "teach",
-"primary": false,
-"website": "http://www.thesouthfieldtrust.com"
-},
-{
 "title": "Science Teacher",
 "school": "The Littlehampton Academy",
 "town": "Littlehampton",
@@ -299,36 +224,6 @@
 "url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-summerdown-school",
 "kind": "teach",
 "primary": true,
-"website": "http://www.thesouthfieldtrust.com"
-},
-{
-"title": "Teacher of Social Studies",
-"school": "Cardinal Newman Catholic School",
-"town": "Hove",
-"lat": 50.8368,
-"lon": -0.1583,
-"miles": 2.7,
-"pay": "",
-"posted": "2026-12-02",
-"closes": "2027-01-11T09:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-social-studies-cardinal-newman-catholic-school-hove-east-sussex",
-"kind": "teach",
-"primary": false,
-"website": "http://www.cncs.co.uk/"
-},
-{
-"title": "Teacher with SMT Responsibilities",
-"school": "Hazel Court School",
-"town": "Eastbourne",
-"lat": 50.8117,
-"lon": 0.2925,
-"miles": 17.9,
-"pay": "£38,400 – £46,940 TLR2 Allowance",
-"posted": "2026-12-02",
-"closes": "2027-02-04T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-with-smt-responsibilities",
-"kind": "teach",
-"primary": false,
 "website": "http://www.thesouthfieldtrust.com"
 },
 {
