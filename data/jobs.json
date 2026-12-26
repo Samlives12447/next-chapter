@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T01:11+00:00",
+"updated": "2026-12-26T11:42+00:00",
 "jobs": [
 {
 "title": "PE Teacher - Secondary Alternative Provision (Newhaven)",
@@ -30,21 +30,6 @@
 "kind": "teach",
 "primary": true,
 "website": "http://www.brantridge-school.co.uk"
-},
-{
-"title": "Pre-School Teacher (Hailsham Primary, Bulrush Lane, Hellingly, E Sussex)",
-"school": "Hailsham Academy",
-"town": "Hailsham",
-"lat": 50.8663,
-"lon": 0.2559,
-"miles": 16.0,
-"pay": "MPS/UPS",
-"posted": "2026-12-18",
-"closes": "2027-01-07T10:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/pre-school-teacher-hailsham-primary-bulrush-lane-hellingly-e-sussex",
-"kind": "teach",
-"primary": true,
-"website": "http://www.hailsham-academy.org"
 },
 {
 "title": "Level 2 Nursery Practitioner",
@@ -122,19 +107,19 @@
 "website": "http://www.shoreham-academy.org"
 },
 {
-"title": "Teacher of Science",
-"school": "The Forest School",
-"town": "Horsham",
-"lat": 51.0588,
-"lon": -0.3081,
-"miles": 16.1,
+"title": "Curriculum Lead Technology",
+"school": "Heathfield Community College",
+"town": "Heathfield",
+"lat": 50.968,
+"lon": 0.2765,
+"miles": 18.4,
 "pay": "",
-"posted": "2026-12-14",
-"closes": "2027-01-18T09:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-fa30be8c-e22d-456b-98c6-d8334da306c9",
-"kind": "teach",
+"posted": "2026-12-16",
+"closes": "2027-01-22T12:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/curriculum-lead-technology-heathfield-community-college",
+"kind": "lead",
 "primary": false,
-"website": "http://www.theforestschool.com/"
+"website": "http://www.heathfieldcc.co.uk"
 },
 {
 "title": "Class Teacher",
@@ -152,19 +137,19 @@
 "website": "http://www.miltonmount.co.uk"
 },
 {
-"title": "Vocational Teacher of Skilled Subject/s",
-"school": "East Sussex Academy",
-"town": "Hailsham",
-"lat": 50.8549,
-"lon": 0.248,
-"miles": 15.7,
+"title": "Teacher of Science",
+"school": "The Forest School",
+"town": "Horsham",
+"lat": 51.0588,
+"lon": -0.3081,
+"miles": 16.1,
 "pay": "",
-"posted": "2026-12-11",
-"closes": "2027-01-04T08:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/vocational-teacher-of-skilled-subject-s",
+"posted": "2026-12-14",
+"closes": "2027-01-18T09:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-fa30be8c-e22d-456b-98c6-d8334da306c9",
 "kind": "teach",
-"primary": true,
-"website": "http://eastsussex.lseat.org.uk"
+"primary": false,
+"website": "http://www.theforestschool.com/"
 },
 {
 "title": "Associate Assistant Head of Behaviour and Operations (Hastings)",
@@ -178,6 +163,21 @@
 "closes": "2027-01-13T08:00",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/associate-assistant-head-of-behaviour-and-operations-hastings",
 "kind": "lead",
+"primary": true,
+"website": "http://eastsussex.lseat.org.uk"
+},
+{
+"title": "Vocational Teacher of Skilled Subject/s",
+"school": "East Sussex Academy",
+"town": "Hailsham",
+"lat": 50.8549,
+"lon": 0.248,
+"miles": 15.7,
+"pay": "",
+"posted": "2026-12-11",
+"closes": "2027-01-04T08:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/vocational-teacher-of-skilled-subject-s",
+"kind": "teach",
 "primary": true,
 "website": "http://eastsussex.lseat.org.uk"
 },
