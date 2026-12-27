@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T18:06+00:00",
+"updated": "2026-12-27T00:48+00:00",
 "jobs": [
 {
 "title": "PE Teacher - Secondary Alternative Provision (Newhaven)",
@@ -45,6 +45,21 @@
 "kind": "teach",
 "primary": true,
 "website": "http://www.hailsham-academy.org"
+},
+{
+"title": "Level 2 Nursery Practitioner",
+"school": "Southgate Primary",
+"town": "Crawley",
+"lat": 51.1058,
+"lon": -0.1904,
+"miles": 17.2,
+"pay": "£21,441",
+"posted": "2026-12-18",
+"closes": "2027-01-03T23:59",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/level-2-nursery-practitioner-southgate-primary",
+"kind": "teach",
+"primary": true,
+"website": "http://www.southgateprimary.co.uk"
 },
 {
 "title": "Class Teacher",
@@ -137,19 +152,19 @@
 "website": "http://www.miltonmount.co.uk"
 },
 {
-"title": "Associate Assistant Head of Behaviour and Operations (Newhaven)",
-"school": "East Sussex Academy",
-"town": "Hailsham",
-"lat": 50.8549,
-"lon": 0.248,
-"miles": 15.7,
-"pay": "From £38,520 to £42,501 actual (From £43,993 to £48,540 FTE)",
-"posted": "2026-12-11",
-"closes": "2027-01-13T08:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/associate-assistant-head-of-behaviour-and-operations-newhaven",
-"kind": "lead",
-"primary": true,
-"website": "http://eastsussex.lseat.org.uk"
+"title": "Teacher of Science",
+"school": "The Forest School",
+"town": "Horsham",
+"lat": 51.0588,
+"lon": -0.3081,
+"miles": 16.1,
+"pay": "",
+"posted": "2026-12-14",
+"closes": "2027-01-18T09:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-fa30be8c-e22d-456b-98c6-d8334da306c9",
+"kind": "teach",
+"primary": false,
+"website": "http://www.theforestschool.com/"
 },
 {
 "title": "Vocational Teacher of Skilled Subject/s",
@@ -163,6 +178,21 @@
 "closes": "2027-01-04T08:00",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/vocational-teacher-of-skilled-subject-s",
 "kind": "teach",
+"primary": true,
+"website": "http://eastsussex.lseat.org.uk"
+},
+{
+"title": "Associate Assistant Head of Behaviour and Operations (Newhaven)",
+"school": "East Sussex Academy",
+"town": "Hailsham",
+"lat": 50.8549,
+"lon": 0.248,
+"miles": 15.7,
+"pay": "From £38,520 to £42,501 actual (From £43,993 to £48,540 FTE)",
+"posted": "2026-12-11",
+"closes": "2027-01-13T08:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/associate-assistant-head-of-behaviour-and-operations-newhaven",
+"kind": "lead",
 "primary": true,
 "website": "http://eastsussex.lseat.org.uk"
 },
@@ -195,51 +225,6 @@
 "kind": "lead",
 "primary": true,
 "website": "http://www.windmills.w-sussex.sch.uk"
-},
-{
-"title": "Teacher Hazel Court",
-"school": "Hazel Court School",
-"town": "Eastbourne",
-"lat": 50.8117,
-"lon": 0.2925,
-"miles": 17.9,
-"pay": "£34,069 – £46,940 SEN Allowance £2885",
-"posted": "2026-12-10",
-"closes": "2027-01-08T12:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-hazel-court",
-"kind": "teach",
-"primary": false,
-"website": "http://www.thesouthfieldtrust.com"
-},
-{
-"title": "KS2 Class Teacher (Temporary Maternity Cover)",
-"school": "The Laurels Primary School, Worthing",
-"town": "Worthing",
-"lat": 50.8282,
-"lon": -0.4268,
-"miles": 14.0,
-"pay": "",
-"posted": "2026-12-10",
-"closes": "2027-01-15T09:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/ks2-class-teacher-temporary-maternity-cover-the-laurels-primary-school-worthing",
-"kind": "teach",
-"primary": true,
-"website": "http://www.laurelsprimary.co.uk"
-},
-{
-"title": "Science Teacher",
-"school": "The Littlehampton Academy",
-"town": "Littlehampton",
-"lat": 50.8148,
-"lon": -0.5353,
-"miles": 18.8,
-"pay": "£34,069 – £52,835",
-"posted": "2026-12-07",
-"closes": "2027-01-04T23:59",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/science-teacher-9ab85ff3-50c2-4b59-8ddc-75b8b9e1eeb5",
-"kind": "teach",
-"primary": false,
-"website": "http://www.tla.woodard.co.uk/"
 },
 {
 "title": "Class Teacher",
@@ -300,21 +285,6 @@
 "kind": "teach",
 "primary": false,
 "website": "http://www.thesouthfieldtrust.com"
-},
-{
-"title": "Level 3 Nursery Practitioner",
-"school": "Southgate Primary",
-"town": "Crawley",
-"lat": 51.1058,
-"lon": -0.1904,
-"miles": 17.2,
-"pay": "£22,425.08",
-"posted": "2026-11-24",
-"closes": "2027-01-03T23:59",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/level-3-nursery-practitioner-southgate-primary",
-"kind": "teach",
-"primary": true,
-"website": "http://www.southgateprimary.co.uk"
 },
 {
 "title": "Headteacher",
