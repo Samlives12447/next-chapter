@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T12:15+00:00",
+"updated": "2027-01-02T18:58+00:00",
 "jobs": [
 {
 "title": "PE Teacher - Secondary Alternative Provision (Newhaven)",
@@ -17,6 +17,21 @@
 "website": "http://eastsussex.lseat.org.uk"
 },
 {
+"title": "Pre-School Teacher (Hailsham Primary, Bulrush Lane, Hellingly, E Sussex)",
+"school": "Hailsham Academy",
+"town": "Hailsham",
+"lat": 50.8663,
+"lon": 0.2559,
+"miles": 16.0,
+"pay": "MPS/UPS",
+"posted": "2026-12-18",
+"closes": "2027-01-07T10:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/pre-school-teacher-hailsham-primary-bulrush-lane-hellingly-e-sussex",
+"kind": "teach",
+"primary": true,
+"website": "http://www.hailsham-academy.org"
+},
+{
 "title": "Level 2 Nursery Practitioner",
 "school": "Southgate Primary",
 "town": "Crawley",
@@ -30,21 +45,6 @@
 "kind": "teach",
 "primary": true,
 "website": "http://www.southgateprimary.co.uk"
-},
-{
-"title": "Cover Teacher (Maternity Cover)",
-"school": "Brantridge School",
-"town": "Haywards Heath",
-"lat": 51.039,
-"lon": -0.1854,
-"miles": 12.7,
-"pay": "UNQT/MPS/UPS",
-"posted": "2026-12-18",
-"closes": "2027-01-08T23:59",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/cover-teacher-maternity-cover-brantridge-school",
-"kind": "teach",
-"primary": true,
-"website": "http://www.brantridge-school.co.uk"
 },
 {
 "title": "Principal",
@@ -107,6 +107,21 @@
 "website": "http://www.heathfieldcc.co.uk"
 },
 {
+"title": "Director of Studies for Maths",
+"school": "Shoreham Academy",
+"town": "Shoreham-by-Sea",
+"lat": 50.836,
+"lon": -0.2475,
+"miles": 6.2,
+"pay": "£63,183 – £69,722",
+"posted": "2026-12-16",
+"closes": "2027-01-21T09:00",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/director-of-studies-for-maths-shoreham-academy-shoreham-by-sea-west-sussex",
+"kind": "teach",
+"primary": false,
+"website": "http://www.shoreham-academy.org"
+},
+{
 "title": "Class Teacher",
 "school": "Milton Mount Primary School",
 "town": "Crawley",
@@ -120,21 +135,6 @@
 "kind": "teach",
 "primary": true,
 "website": "http://www.miltonmount.co.uk"
-},
-{
-"title": "Teacher of Science",
-"school": "The Forest School",
-"town": "Horsham",
-"lat": 51.0588,
-"lon": -0.3081,
-"miles": 16.1,
-"pay": "",
-"posted": "2026-12-14",
-"closes": "2027-01-18T09:00",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-science-fa30be8c-e22d-456b-98c6-d8334da306c9",
-"kind": "teach",
-"primary": false,
-"website": "http://www.theforestschool.com/"
 },
 {
 "title": "Associate Assistant Head of Behaviour and Operations (Newhaven)",
